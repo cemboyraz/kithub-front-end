@@ -124,3 +124,22 @@
   background: #2e2a24;
   margin: 40px 0;
 }
+/* BookDetailPage.css içine bunları ekle/güncelle */
+.detail-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.interactive-section {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #3e3a34;
+}
+
+.comment-item {
+  background: #1a1915;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}

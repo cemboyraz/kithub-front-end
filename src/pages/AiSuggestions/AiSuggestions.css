@@ -1,0 +1,135 @@
+.ai-page {
+  min-height: 100vh;
+  background: #0e0d0b;
+  color: #f5efe3;
+}
+
+.ai-container {
+  padding: 48px 56px;
+}
+
+.ai-hero {
+  max-width: 760px;
+  margin-bottom: 36px;
+}
+
+.ai-eyebrow {
+  color: #C8891E;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.ai-hero h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 56px;
+  margin: 10px 0;
+}
+
+.ai-hero p {
+  color: #a99f8f;
+  line-height: 1.7;
+}
+
+.ai-panel {
+  background: #15120e;
+  border: 1px solid #2e261c;
+  border-radius: 24px;
+  padding: 28px;
+  margin-bottom: 40px;
+}
+
+.ai-panel h2,
+.ai-results h2 {
+  margin-top: 0;
+}
+
+.mood-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.mood-chip {
+  background: #1c1711;
+  color: #a99f8f;
+  border: 1px solid #332a20;
+  border-radius: 999px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.mood-chip.active,
+.mood-chip:hover {
+  background: #C8891E;
+  color: #111;
+}
+
+.ai-textarea {
+  width: 100%;
+  min-height: 110px;
+  background: #0e0d0b;
+  color: #f5efe3;
+  border: 1px solid #332a20;
+  border-radius: 18px;
+  padding: 16px;
+  resize: vertical;
+  outline: none;
+}
+
+.generate-btn {
+  margin-top: 18px;
+  background: linear-gradient(135deg, #C8891E, #f0b44d);
+  color: #111;
+  border: none;
+  border-radius: 999px;
+  padding: 13px 22px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 24px;
+}
+
+.ai-card {
+  background: #15120e;
+  border: 1px solid #2e261c;
+  border-radius: 22px;
+  padding: 22px;
+}
+
+.ai-card-tag {
+  color: #C8891E;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.ai-card h3 {
+  font-size: 22px;
+  margin: 12px 0 6px;
+}
+
+.ai-author {
+  color: #9a8f7f;
+  margin-bottom: 14px;
+}
+
+.ai-reason {
+  color: #c7bba8;
+  line-height: 1.6;
+}
+
+.ai-small-btn {
+  margin-top: 12px;
+  background: #1c1711;
+  color: #f5efe3;
+  border: 1px solid #332a20;
+  border-radius: 999px;
+  padding: 9px 14px;
+  cursor: pointer;
+}

@@ -20,7 +20,7 @@ export default function Register() {
     });
   };
 
-  // İŞTE EKSİK OLAN 2. PARÇA: Gerçek API İsteği (Başına async ekledik)
+  //  Gerçek API İsteği (Başına async ekledik)
   const handleSubmit = async (e) => {
     e.preventDefault(); 
     
@@ -30,7 +30,7 @@ export default function Register() {
     }
     
     try {
-      // Backend'in beklediği formata (DTO'ya) göre paketi hazırlıyoruz
+      // DTO'ya göre paketi hazırlıyoruz ço şekilde aktarıcaz
       const payload = {
         username: formData.name, // Backend'de ismi username olduğu için eşledik
         email: formData.email,
@@ -42,7 +42,7 @@ export default function Register() {
       // Axios ile POST isteğini ateşliyoruz!
       const response = await api.post('/auth/register', payload);
 
-      // Eğer buraya geçerse 200 OK almışız demektir!
+
       console.log("Sunucudan gelen cevap:", response.data);
       alert("Kayıt Başarılı! 🎉");
       
@@ -108,7 +108,7 @@ export default function Register() {
                 value={formData.password}
                 onChange={handleChange}
                 required
-                minLength="6"
+                minLength="10"
               />
             </div>
 

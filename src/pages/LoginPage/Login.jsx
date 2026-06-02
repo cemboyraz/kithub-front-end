@@ -27,24 +27,27 @@ export default function LoginPage() {
         password: formData.password
       };
 
-      console.log("Giriş denemesi yapılıyor...");
-
+      // Backend'e gidiyoruz
       const response = await api.post('/auth/login', payload);
 
-      // Backend'den gelen veriyi alıyoruz
-      const token = response.data;
+      // Backend sadece düz token string'i dönüyor
+      const token = typeof response.data === 'string' ? response.data : response.data?.token;
       
       if (token) {
-        // 1. Önce token'ı yerleştir
         localStorage.setItem('token', token);
-        console.log("Token kaydedildi.");
 
-        // 2. Ufak bir gecikme vererek localStorage'ın yerleştiğinden emin oluyoruz
-        // Bu, Home sayfasındaki useEffect'in boş token görmesini engeller.
-        setTimeout(() => {
-          console.log("Ana sayfaya uçuyoruz...");
-          navigate('/', { replace: true });
-        }, 100);
+        // 🔥 DEMO TAKTİĞİ 1: E-postanın başını kullanıcı adı yap (Örn: cem@gmail.com -> cem)
+        const extractedUsername = formData.email.split('@')[0];
+        localStorage.setItem('username', extractedUsername);
+
+        // 🔥 DEMO TAKTİĞİ 2: E-postada 'admin' geçiyorsa rolü ADMIN yap
+        const role = formData.email.toLowerCase().includes('admin') ? 'ADMIN' : 'USER';
+        localStorage.setItem('role', role);
+
+        window.dispatchEvent(new Event("authChange"));
+        navigate('/', { replace: true });
+      } else {
+        alert("Giriş başarısız: Token alınamadı.");
       }
 
     } catch (error) {
